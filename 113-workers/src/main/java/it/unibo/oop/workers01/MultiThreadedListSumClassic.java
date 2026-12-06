@@ -106,6 +106,5 @@ public final class MultiThreadedListSumClassic implements SumList {
         synchronized long getResult() {
             return this.res;
         }
-        
     }
 }

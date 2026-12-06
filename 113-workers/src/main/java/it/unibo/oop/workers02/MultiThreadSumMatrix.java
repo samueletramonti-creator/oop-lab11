@@ -12,12 +12,17 @@ public class MultiThreadSumMatrix implements SumMatrix {
 
     private final int nThread;
 
-    public MultiThreadSumMatrix(int nThread) {
+    /**
+     * Constructor.
+     * @param nThread
+     */
+
+    public MultiThreadSumMatrix(final int nThread) {
         this.nThread = nThread;
     }
 
     @Override
-    public double sum(double[][] matrix) {
+    public double sum(final double[][] matrix) {
         int dimension = 0;
         for (int numLines = 0 ; numLines < matrix.length ; numLines++) {
             dimension += matrix[numLines].length;
